@@ -1,65 +1,137 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0">
-  <title>3dStatisticalLearning | Portfolio</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" href="favicon.ico">
-  <meta name="description" content="Professional portfolio of 3dStatisticalLearning. Explore projects, skills, and contact information.">
-</head>
-<body>
-  <header>
-    <div class="container">
-      <h1>3dStatisticalLearning</h1>
-      <p class="subtitle">Data Science · Machine Learning · Open Source Enthusiast</p>
-      <nav>
-        <a href="#projects">Projects</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-        <a href="https://github.com/3dStatisticalLearning" target="_blank" rel="noopener">GitHub</a>
-      </nav>
-    </div>
-  </header>
-  <main>
-    <section id="projects" class="container">
-      <h2>Featured Projects</h2>
-      <div class="projects-grid">
-        <!-- Example Project Card -->
-        <div class="project-card">
-          <h3>Project Title</h3>
-          <p>Short description of your project. What it does, tech stack, and why it's interesting.</p>
-          <a href="https://github.com/3dStatisticalLearning/your-project" target="_blank" rel="noopener">View on GitHub</a>
-        </div>
-        <!-- Copy and update the above card for each project -->
-        <!--
-        <div class="project-card">
-          <h3>Another Project</h3>
-          <p>Another project description.</p>
-          <a href="https://github.com/3dStatisticalLearning/another-project" target="_blank" rel="noopener">View on GitHub</a>
-        </div>
-        -->
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f5f0">
+    <meta name="description" content="Applied statistical learning, machine learning, and data science projects by 3dStatisticalLearning.">
+    <title>3dStatisticalLearning — Applied Data Science</title>
+    <link rel="preconnect" href="https://api.github.com">
+    <link rel="stylesheet" href="styles.css">
+    <script src="projects.js?v=2" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="wordmark" href="#" aria-label="3dStatisticalLearning home">
+          <span class="brand-mark" aria-hidden="true">3d</span>
+          <span>Statistical<span class="wordmark-light">Learning</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#work">Selected work</a>
+          <a href="#approach">Our approach</a>
+          <a href="https://3d-statistical-learning.com/en/" target="_blank" rel="noopener noreferrer">Main website <span aria-hidden="true">↗</span></a>
+        </nav>
+        <a class="header-cta" href="https://github.com/3dStatisticalLearning" target="_blank" rel="noopener noreferrer">
+          GitHub <span aria-hidden="true">↗</span>
+        </a>
       </div>
-    </section>
-    <section id="about" class="container">
-      <h2>About Me</h2>
-      <p>
-        Hi, I'm <strong>3dStatisticalLearning</strong>. I'm passionate about statistical learning, data science, and developing open-source solutions. I enjoy building innovative projects and sharing knowledge with the community. My expertise includes <em>Python, Machine Learning, Deep Learning, Data Visualization,</em> and more.
-      </p>
-    </section>
-    <section id="contact" class="container">
-      <h2>Contact</h2>
-      <ul class="contact-list">
-        <li><strong>Email:</strong> <a href="mailto:your.email@example.com">your.email@example.com</a></li>
-        <li><strong>GitHub:</strong> <a href="https://github.com/3dStatisticalLearning" target="_blank" rel="noopener">3dStatisticalLearning</a></li>
-        <!-- Add more social links as needed -->
-      </ul>
-    </section>
-  </main>
-  <footer>
-    <div class="container">
-      &copy; 2025 3dStatisticalLearning. All rights reserved.
-    </div>
-  </footer>
-</body>
+    </header>
+
+    <main id="main">
+      <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Independent data science portfolio</p>
+          <h1 id="hero-title">Make better decisions<br>with <span>better data.</span></h1>
+          <p class="hero-intro">We turn complex data into clear, practical insight — with statistical thinking, thoughtful machine learning, and work you can explore for yourself.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#work">Explore our work <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="https://3d-statistical-learning.com/en/" target="_blank" rel="noopener noreferrer">Visit 3d Statistical Learning <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note">
+            <span class="note-rule" aria-hidden="true"></span>
+            <p>From research questions to real-world applications.<br><strong>Built with curiosity. Grounded in evidence.</strong></p>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-caption"><span>DATA → DECISIONS</span><span>FIELD NOTES&nbsp; / &nbsp;01</span></div>
+          <div class="art-grid"></div>
+          <svg class="chart" viewBox="0 0 520 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M37 289H490M37 230H490M37 171H490M37 112H490M37 53H490" stroke="#41675A" stroke-opacity=".22" stroke-width="1"/>
+            <path d="M37 32V289H490" stroke="#41675A" stroke-opacity=".5" stroke-width="1.5"/>
+            <path d="M56 265C95 252 100 213 143 224C186 235 194 176 233 187C272 198 294 145 324 154C354 163 378 89 411 109C444 129 457 70 481 48" stroke="#D8764A" stroke-width="4" stroke-linecap="round"/>
+            <path d="M56 265C95 252 100 213 143 224C186 235 194 176 233 187C272 198 294 145 324 154C354 163 378 89 411 109C444 129 457 70 481 48V289H56V265Z" fill="url(#chart-fill)" fill-opacity=".72"/>
+            <circle cx="324" cy="154" r="7" fill="#F6F5F0" stroke="#D8764A" stroke-width="3"/>
+            <circle cx="481" cy="48" r="7" fill="#D8764A"/>
+            <path d="M324 154V289" stroke="#D8764A" stroke-opacity=".4" stroke-dasharray="4 5"/>
+            <rect x="260" y="106" width="104" height="32" rx="4" fill="#F6F5F0"/>
+            <text x="272" y="127" fill="#25483D" font-size="12" font-family="Arial, sans-serif" letter-spacing="1">SIGNAL FOUND</text>
+            <defs>
+              <linearGradient id="chart-fill" x1="268" y1="48" x2="268" y2="289" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#D8764A" stop-opacity=".28"/>
+                <stop offset="1" stop-color="#D8764A" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="art-index"><span>FIG. 01</span><span>FINDING THE SIGNAL IN THE NOISE</span></div>
+          <span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span>
+        </div>
+        <div class="hero-bottom">
+          <span>STATISTICS</span><span>·</span><span>MACHINE LEARNING</span><span>·</span><span>APPLIED RESEARCH</span>
+        </div>
+      </section>
+
+      <section class="work-section" id="work" aria-labelledby="work-title">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">A growing body of work</p>
+              <h2 id="work-title">Ideas, put into practice.</h2>
+            </div>
+            <p class="section-intro">Real-world questions, explored through reproducible projects and case studies. Each project links directly to its code and documentation.</p>
+          </div>
+          <div class="work-toolbar">
+            <div class="filters" role="group" aria-label="Filter projects">
+              <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All work</button>
+              <button class="filter-button" type="button" data-filter="case-study" aria-pressed="false">Case studies</button>
+              <button class="filter-button" type="button" data-filter="experiment" aria-pressed="false">Experiments</button>
+            </div>
+            <p class="project-count" id="project-count" aria-live="polite">Loading projects…</p>
+          </div>
+          <div class="projects-grid" id="projects-grid" aria-live="polite" aria-busy="true">
+            <div class="loading-card"><span class="loading-dot"></span> Bringing the latest projects together…</div>
+          </div>
+          <div class="all-projects">
+            <a class="button button-outline" href="https://github.com/3dStatisticalLearning?tab=repositories" target="_blank" rel="noopener noreferrer">
+              Browse all repositories on GitHub <span aria-hidden="true">↗</span>
+            </a>
+            <p>New projects appear here automatically as they’re added to GitHub.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="approach-section shell" id="approach" aria-labelledby="approach-title">
+        <div class="approach-label">
+          <p class="eyebrow">The way we work</p>
+          <span class="approach-number">02 / 03</span>
+        </div>
+        <div class="approach-content">
+          <h2 id="approach-title">Good analysis starts<br>with the <em>right question.</em></h2>
+          <p>Our work brings together rigorous statistical methods and modern machine learning to solve meaningful problems. We value transparent methods, careful validation, and results that make sense beyond the model.</p>
+          <div class="principles">
+            <div><span class="principle-index">01</span><strong>Evidence first</strong><span>Methods chosen to fit the question.</span></div>
+            <div><span class="principle-index">02</span><strong>Clear by design</strong><span>Explainable work, documented openly.</span></div>
+            <div><span class="principle-index">03</span><strong>Made to matter</strong><span>Insight that connects to real decisions.</span></div>
+          </div>
+          <a class="text-link" href="https://3d-statistical-learning.com/en/" target="_blank" rel="noopener noreferrer">Learn more about us <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <a class="wordmark footer-brand" href="#">
+          <span class="brand-mark" aria-hidden="true">3d</span>
+          <span>Statistical<span class="wordmark-light">Learning</span></span>
+        </a>
+        <p>Thoughtful data science, made tangible.</p>
+        <div class="footer-links">
+          <a href="https://3d-statistical-learning.com/en/" target="_blank" rel="noopener noreferrer">Main website <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/3dStatisticalLearning" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <span class="copyright">© <span id="current-year">2026</span> 3dStatisticalLearning</span>
+      </div>
+    </footer>
+  </body>
 </html>
