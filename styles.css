@@ -299,6 +299,42 @@ h1 span { color: var(--green); font-family: var(--serif); font-weight: 400; font
 
 .hero-bottom span:nth-child(even) { color: var(--orange); }
 
+.services-section { padding: 95px 0 96px; border-top: 1px solid rgba(37, 72, 61, .1); background: #edf0e9; }
+
+.services-heading { margin-bottom: 36px; }
+.services-intro { max-width: 375px; }
+.services-intro p { margin: 0 0 15px; color: var(--muted); font-size: 13px; line-height: 1.8; }
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.service-card {
+  display: flex;
+  min-height: 230px;
+  flex-direction: column;
+  padding: 23px;
+  border: 1px solid #dfe4da;
+  background: rgba(255, 254, 250, .88);
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-3px);
+  border-color: #bdc9bc;
+  box-shadow: 0 10px 24px rgba(28, 48, 41, .06);
+}
+
+.service-index { color: var(--orange); font-size: 9px; font-weight: 700; letter-spacing: 1.1px; }
+.service-card h3 { margin: 20px 0 10px; font-family: var(--display); font-size: 17px; font-weight: 700; letter-spacing: -.5px; line-height: 1.4; }
+.service-card p { margin: 0 0 20px; color: #68756e; font-size: 11px; line-height: 1.75; }
+.service-card a { margin-top: auto; color: var(--green); font-size: 10px; font-weight: 700; line-height: 1.6; text-decoration: none; }
+.service-card a:hover { color: var(--orange); }
+.service-card a span { padding-left: 4px; color: var(--orange); }
+.services-note { margin: 20px 0 0; color: #7a837b; font-size: 10px; line-height: 1.6; }
+
 .work-section { padding: 100px 0 104px; background: var(--white); }
 
 .section-heading {
@@ -504,6 +540,7 @@ h2 {
   .hero-art { min-height: 330px; }
   h1 { font-size: clamp(40px, 6vw, 58px); letter-spacing: -3px; }
   .hero-note { margin-top: 40px; }
+  .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .approach-section { gap: 45px; }
   .footer-inner { flex-wrap: wrap; justify-content: space-between; padding-top: 21px; padding-bottom: 21px; }
@@ -517,7 +554,7 @@ h2 {
   .brand-mark { width: 29px; height: 29px; }
   .main-nav { gap: 15px; }
   .main-nav a { font-size: 10px; }
-  .main-nav a:nth-child(2) { display: none; }
+  .main-nav a:nth-child(2), .main-nav a:nth-child(3) { display: none; }
   .header-cta { min-height: 32px; gap: 7px; padding: 0 9px; font-size: 10px; }
   .hero { display: flex; flex-direction: column; align-items: stretch; gap: 35px; padding-top: 59px; padding-bottom: 76px; }
   h1 { font-size: clamp(43px, 11vw, 62px); letter-spacing: -3.4px; }
@@ -528,6 +565,9 @@ h2 {
   .chart { width: 100%; }
   .section-heading { align-items: flex-start; flex-direction: column; gap: 17px; margin-bottom: 32px; }
   .section-intro { max-width: 480px; }
+  .services-section { padding: 68px 0 70px; }
+  .services-grid { grid-template-columns: 1fr; gap: 11px; }
+  .service-card { min-height: 205px; }
   .work-section { padding: 68px 0 70px; }
   .work-toolbar { align-items: flex-start; flex-direction: column; gap: 10px; }
   .projects-grid { grid-template-columns: 1fr; gap: 11px; }
